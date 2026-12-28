@@ -1,0 +1,5 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-navy text-slate-100;font-family:"Segoe UI",system-ui,sans-serif}
+@layer components{.panel{@apply bg-slate2 border border-slate-700 rounded-lg p-5}
+.field{@apply w-full bg-navy border border-slate-600 rounded px-3 py-2}
+.btn{@apply rounded px-4 py-2 font-semibold bg-cyan2 text-navy disabled:opacity-50}}

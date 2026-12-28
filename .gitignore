@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node.js
+node_modules/
+build/
+coverage/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+
+# Private datasets - exclude until reviewed
+lendrixa-ml/data/
+
+# Python testing and cache
+.pytest_cache/
+.mypy_cache/
