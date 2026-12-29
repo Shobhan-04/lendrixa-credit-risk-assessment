@@ -29,6 +29,75 @@ The deployed application uses a calibrated XGBoost-based model exposed through a
 
 ---
 
+## Project Structure
+
+```text
+lendrixa-credit-risk-assessment/
+│
+├── lendrixa-frontend/
+│   └── lendrixa/
+│       ├── public/
+│       ├── src/
+│       │   ├── components/
+│       │   ├── pages/
+│       │   │   ├── CreditAssessment.jsx
+│       │   │   └── ModelPerformance.jsx
+│       │   ├── services/
+│       │   │   └── api.js
+│       │   ├── App.js
+│       │   └── index.js
+│       ├── .env.example
+│       ├── package.json
+│       ├── tailwind.config.js
+│       └── README.md
+│
+├── lendrixa-backend/
+│   ├── app/
+│   │   ├── api/
+│   │   ├── core/
+│   │   ├── schemas/
+│   │   ├── services/
+│   │   └── main.py
+│   ├── artifacts/
+│   │   ├── credit_risk_model.pkl
+│   │   ├── best_threshold.pkl
+│   │   ├── release.json
+│   │   └── shap_background.csv
+│   ├── tests/
+│   ├── requirements.in
+│   ├── requirements.txt
+│   ├── pytest.ini
+│   └── README.md
+│
+├── lendrixa-ml/
+│   ├── data/
+│   │   └── credit_risk_dataset.csv
+│   ├── notebooks/
+│   ├── README.md
+│   └── ...
+│
+├── docs/
+│   └── screenshots/
+│       ├── overview.png
+│       ├── credit-assessment.png
+│       └── model-performance.png
+│
+├── render.yaml
+└── README.md
+```
+
+### Component Overview
+
+| Directory | Responsibility |
+|---|---|
+| `lendrixa-frontend/` | React-based user interface and API integration |
+| `lendrixa-backend/` | FastAPI services, model inference, SHAP explanations, and backend tests |
+| `lendrixa-ml/` | Dataset exploration, preprocessing, model development, and evaluation |
+| `docs/screenshots/` | Application screenshots used in the project documentation |
+| `render.yaml` | Backend deployment configuration for Render |
+
+---
+
 ## Application Screenshots
 
 The following screenshots showcase the main sections of the deployed application.
