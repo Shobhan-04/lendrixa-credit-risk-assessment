@@ -2,7 +2,7 @@
 
 **An end-to-end machine learning application for credit risk assessment, model evaluation, and explainable AI.**
 
-\<p align="center">   \<a href="[https://lendrixa.vercel.app/](https://lendrixa.vercel.app/)">     \<strong>Live Application\</strong>   \</a>   \&nbsp; | \&nbsp;   \<a href="[https://credit-ledger-80rn.onrender.com/docs](https://credit-ledger-80rn.onrender.com/docs)">     \<strong>API Documentation\</strong>   \</a>   \&nbsp; | \&nbsp;   \<a href="[https://github.com/Shobhan-04/lendrixa-credit-risk-assessment](https://github.com/Shobhan-04/lendrixa-credit-risk-assessment)">     \<strong>GitHub Repository\</strong>   \</a> \</p>
+[Live Application](https://lendrixa.vercel.app/) · [API Documentation](https://credit-ledger-80rn.onrender.com/docs) · [GitHub Repository](https://github.com/Shobhan-04/lendrixa-credit-risk-assessment)
 
 ---
 
@@ -10,11 +10,9 @@
 
 Lendrixa is an explainable machine learning prototype designed to demonstrate how machine learning can support credit risk assessment.
 
-The project explores and compares three classification algorithms — **Logistic Regression, Random Forest, and XGBoost** — and implements an end-to-end workflow covering data preprocessing, model training, hyperparameter tuning, probability calibration, decision threshold optimization, and SHAP-based explainability.
+The project explores and compares three classification algorithms: **Logistic Regression, Random Forest, and XGBoost**. It implements an end-to-end workflow covering data preprocessing, model training, hyperparameter tuning, probability calibration, decision threshold optimization, and SHAP-based explainability.
 
 The deployed application uses a calibrated XGBoost-based model exposed through a FastAPI backend and an interactive React frontend.
-
-Its objective is to make model predictions and their underlying feature contributions easier to understand through an accessible web application.
 
 ### Key Highlights
 
@@ -33,33 +31,31 @@ Its objective is to make model predictions and their underlying feature contribu
 
 ## Application Screenshots
 
-The following screenshots showcase the three main sections of the deployed Lendrixa application.
+The following screenshots showcase the main sections of the deployed application.
 
-### 1. Overview
+### 1. Application Overview
 
-
+![Lendrixa Application Overview](docs/screenshots/overview.png)
 
 *The application overview and project dashboard.*
 
 ### 2. Credit Assessment
 
-
+![Lendrixa Credit Assessment](docs/screenshots/credit-assessment.png)
 
 *The credit assessment interface for entering applicant information and obtaining a model prediction.*
 
 ### 3. Model Performance
 
+![Lendrixa Model Performance](docs/screenshots/model-performance.png)
 
+*Offline holdout evaluation metrics and model performance information.*
 
-*Offline holdout evaluation metrics, classification performance, and model evaluation information.*
-
-**Screenshot setup:** Save the three production screenshots in `docs/screenshots/` using these exact filenames:
+**Screenshot setup:** Save actual screenshots captured from the production application in `docs/screenshots/` using these exact filenames:
 
 - `overview.png`
 - `credit-assessment.png`
 - `model-performance.png`
-
-The images should be captured from the live production application at [https://lendrixa.vercel.app](https://lendrixa.vercel.app).
 
 ---
 
@@ -82,11 +78,11 @@ The project follows a structured machine learning workflow:
 
 ### Algorithms Explored
 
-| Algorithm           | Purpose                         |
-| ------------------- | ------------------------------- |
-| Logistic Regression | Baseline classification model   |
-| Random Forest       | Ensemble-based classification   |
-| XGBoost             | Gradient-boosted classification |
+| Algorithm | Purpose |
+|---|---|
+| Logistic Regression | Baseline classification model |
+| Random Forest | Ensemble-based classification |
+| XGBoost | Gradient-boosted classification |
 
 The deployed prediction service uses the selected calibrated XGBoost-based model.
 
@@ -98,73 +94,72 @@ A decision threshold is optimized using a nested cross-validation approach with 
 
 The selected demonstration threshold is approximately **0.5040**.
 
-The final classification is based on the optimized threshold rather than assuming that every model should use the default 0.50 cutoff.
+The final classification uses this optimized threshold rather than assuming that every model should use the default 0.50 cutoff.
 
 ### Explainable AI — SHAP
 
 Lendrixa integrates SHAP (SHapley Additive exPlanations) to help explain individual model predictions.
 
-The backend uses SHAP's `PermutationExplainer` to estimate feature contributions for an applicant's predicted default probability.
+The backend uses SHAP's `PermutationExplainer` to estimate feature contributions to an applicant's predicted default probability.
 
-This helps users understand which applicant attributes contribute positively or negatively to the model's output.
+These contributions help users understand which applicant attributes influence the model's output. They describe model behaviour and should not be interpreted as causal relationships.
 
 ---
 
 ## Model Performance
 
-Lendrixa reports performance using a verified offline holdout evaluation.
+Lendrixa reports performance using a verified **offline holdout evaluation**.
 
-**Evaluation type:** Offline holdout evaluation
-**Test samples:** 6,306
-**Evaluation threshold:** 0.5040265555
+| Evaluation Detail | Value |
+|---|---:|
+| Evaluation Type | Offline Holdout Evaluation |
+| Test Samples | 6,306 |
+| Decision Threshold | 0.5040265555 |
 
 ### Evaluation Metrics
 
-| Metric            | Result |
-| ----------------- | -----: |
-| Accuracy          | 93.72% |
-| Precision         | 95.23% |
-| Recall            | 74.67% |
-| F1-score          | 83.70% |
-| Specificity       | 98.97% |
+| Metric | Result |
+|---|---:|
+| Accuracy | 93.72% |
+| Precision | 95.23% |
+| Recall | 74.67% |
+| F1-score | 83.70% |
+| Specificity | 98.97% |
 | Balanced Accuracy | 86.82% |
 
 ### Confusion Matrix
 
 | Actual / Predicted | Non-default | Default |
-| ------------------ | ----------: | ------: |
-| Non-default        |       4,893 |      51 |
-| Default            |         345 |   1,017 |
+|---|---:|---:|
+| Non-default | 4,893 | 51 |
+| Default | 345 | 1,017 |
 
 ### 95% Confidence Intervals
 
-| Metric   | Lower Bound | Upper Bound |
-| -------- | ----------: | ----------: |
-| F1-score |      82.13% |      85.30% |
-| Recall   |      72.30% |      76.93% |
+| Metric | Lower Bound | Upper Bound |
+|---|---:|---:|
+| F1-score | 82.13% | 85.30% |
+| Recall | 72.30% | 76.93% |
 
-These results represent an offline holdout evaluation and should not be interpreted as guaranteed performance on future or real-world lending populations.
+These results represent an offline holdout evaluation. They should not be interpreted as guaranteed performance on future or real-world lending populations.
 
 ---
 
 ## Technology Stack
 
 ### Frontend
-
 - React.js
 - JavaScript
 - Tailwind CSS
 - Axios
 
 ### Backend
-
 - Python
 - FastAPI
 - Pydantic
 - Uvicorn
 
 ### Machine Learning and Explainability
-
 - Scikit-learn
 - XGBoost
 - SHAP
@@ -172,11 +167,9 @@ These results represent an offline holdout evaluation and should not be interpre
 - NumPy
 
 ### Testing
-
 - Pytest
 
-### Deployment
-
+### Deployment and Version Control
 - Vercel — Frontend hosting
 - Render — Backend hosting
 - GitHub — Version control and source management
@@ -205,20 +198,20 @@ These results represent an offline holdout evaluation and should not be interpre
           |                 |
           v                 v
  +----------------+  +----------------+
- | Credit Risk    |  | SHAP            |
- | Prediction     |  | Explainability  |
- | Model          |  | Service         |
+ | Credit Risk    |  | SHAP           |
+ | Prediction     |  | Explainability |
+ | Model          |  | Service        |
  +----------------+  +----------------+
           |
           v
  +----------------------+
  | Prediction Response  |
  | Default Probability  |
- | Risk Classification |
+ | Risk Classification  |
  +----------------------+
           |
           v
-      FRONTEND
+       FRONTEND
 ```
 
 ---
@@ -227,12 +220,12 @@ These results represent an offline holdout evaluation and should not be interpre
 
 The FastAPI backend exposes the following endpoints:
 
-| Method | Endpoint   | Description                                 |
-| ------ | ---------- | ------------------------------------------- |
-| GET    | `/health`  | Backend and model health status             |
-| POST   | `/predict` | Generate a credit risk prediction           |
-| POST   | `/explain` | Generate SHAP-based explanations            |
-| GET    | `/metrics` | Retrieve offline holdout evaluation metrics |
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/health` | Backend and model health status |
+| POST | `/predict` | Generate a credit risk prediction |
+| POST | `/explain` | Generate SHAP-based explanations |
+| GET | `/metrics` | Retrieve offline holdout evaluation metrics |
 
 ### Example Prediction Request
 
@@ -264,7 +257,7 @@ The prediction endpoint returns information including:
 
 Explore the interactive Swagger documentation:
 
-[https://credit-ledger-80rn.onrender.com/docs](https://credit-ledger-80rn.onrender.com/docs)
+[Open Lendrixa API Documentation](https://credit-ledger-80rn.onrender.com/docs)
 
 ---
 
@@ -292,7 +285,7 @@ cd lendrixa-backend
 python -m venv env
 ```
 
-Activate the virtual environment:
+Activate the virtual environment.
 
 **Linux / macOS / WSL**
 
@@ -352,7 +345,7 @@ Frontend:
 
 [http://localhost:3000](http://localhost:3000)
 
-**Note:** Environment variables are embedded during the frontend build. Restart the development server after changing `.env`. Never commit secrets or private environment files.
+**Note:** Frontend environment variables are embedded during the build. Restart the development server after changing `.env`. Never commit private environment files or secrets.
 
 ---
 
@@ -360,7 +353,7 @@ Frontend:
 
 The backend test suite is implemented using Pytest.
 
-Run:
+Run the tests:
 
 ```bash
 cd lendrixa-backend
@@ -368,7 +361,7 @@ cd lendrixa-backend
 pytest -q
 ```
 
-**Latest verified test result:** 60 passed.
+**Latest verified backend test result: 60 passed.**
 
 ---
 
@@ -376,15 +369,13 @@ pytest -q
 
 Lendrixa is deployed using separate frontend and backend services.
 
-| Component         | Platform         | Deployment                                                                 |
-| ----------------- | ---------------- | -------------------------------------------------------------------------- |
-| Frontend          | Vercel           | [lendrixa.vercel.app](https://lendrixa.vercel.app)                         |
-| Backend           | Render           | [credit-ledger-80rn.onrender.com](https://credit-ledger-80rn.onrender.com) |
-| API Documentation | FastAPI / Render | [Swagger UI](https://credit-ledger-80rn.onrender.com/docs)                 |
+| Component | Platform | Deployment |
+|---|---|---|
+| Frontend | Vercel | [lendrixa.vercel.app](https://lendrixa.vercel.app/) |
+| Backend | Render | [credit-ledger-80rn.onrender.com](https://credit-ledger-80rn.onrender.com/) |
+| API Documentation | FastAPI / Render | [Swagger UI](https://credit-ledger-80rn.onrender.com/docs) |
 
-The frontend communicates with the backend using HTTPS REST API requests.
-
-The deployed backend is configured to allow requests from the production frontend origin.
+The frontend communicates with the backend using HTTPS REST API requests. The deployed backend is configured to allow requests from the production frontend origin.
 
 ---
 
@@ -421,12 +412,11 @@ Potential areas for further development include:
 
 **Shobhan Satpathy**
 
-B.Tech — Computer Science and Engineering
-
+B.Tech — Computer Science and Engineering  
 Siksha 'O' Anusandhan University, ITER
 
-- GitHub: [https://github.com/Shobhan-04](https://github.com/Shobhan-04)
-- LinkedIn: [https://www.linkedin.com/in/shobhanengineer/](https://www.linkedin.com/in/shobhanengineer/)
+- **GitHub:** [Shobhan-04](https://github.com/Shobhan-04)
+- **LinkedIn:** [shobhanengineer](https://www.linkedin.com/in/shobhanengineer/)
 
 ---
 
@@ -434,10 +424,8 @@ Siksha 'O' Anusandhan University, ITER
 
 The project uses publicly available credit risk data for educational machine learning experimentation.
 
-Dataset reference: Kaggle — [Credit Risk Dataset by laotse](https://www.kaggle.com/datasets/laotse/credit-risk-dataset).
+**Dataset:** [Credit Risk Dataset — Kaggle by laotse](https://www.kaggle.com/datasets/laotse/credit-risk-dataset)
 
 ---
 
-\<p align="center">
-&#x20; \<strong>Lendrixa — Making Credit Risk Modelling More Explainable.\</strong>
-\</p>
+**Lendrixa — Making Credit Risk Modelling More Explainable.**
