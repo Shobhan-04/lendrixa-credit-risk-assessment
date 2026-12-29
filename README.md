@@ -2,7 +2,7 @@
 
 **An end-to-end machine learning application for credit risk assessment, model evaluation, and explainable AI.**
 
-[Live Application](https://lendrixa.vercel.app/) · [API Documentation](https://credit-ledger-80rn.onrender.com/docs) · [GitHub Repository](https://github.com/Shobhan-04/lendrixa-credit-risk-assessment)
+([Live Application](https://lendrixa.vercel.app/)) · ([API Documentation](https://credit-ledger-80rn.onrender.com/docs)) · ([GitHub Repository](https://github.com/Shobhan-04/lendrixa-credit-risk-assessment))
 
 ---
 
@@ -174,47 +174,71 @@ These results represent an offline holdout evaluation. They should not be interp
 - Render — Backend hosting
 - GitHub — Version control and source management
 
----
-
 ## System Architecture
 
 ```text
-                 USER
-                   |
-                   v
-        +----------------------+
-        |   React Frontend     |
-        |      (Vercel)        |
-        +----------------------+
-                   |
-                   | HTTPS / REST API
-                   v
-        +----------------------+
-        |    FastAPI Backend   |
-        |      (Render)        |
-        +----------------------+
-                   |
-          +--------+--------+
-          |                 |
-          v                 v
- +----------------+  +----------------+
- | Credit Risk    |  | SHAP           |
- | Prediction     |  | Explainability |
- | Model          |  | Service        |
- +----------------+  +----------------+
-          |
-          v
- +----------------------+
- | Prediction Response  |
- | Default Probability  |
- | Risk Classification  |
- +----------------------+
-          |
-          v
-       FRONTEND
+                    USER
+                      |
+                      v
+        +----------------------------+
+        |      REACT FRONTEND        |
+        |          Vercel            |
+        |                            |
+        |  Applicant Input Interface |
+        |  Prediction Dashboard      |
+        |  Model Performance View    |
+        +----------------------------+
+                      |
+                      | HTTPS / REST API
+                      v
+        +----------------------------+
+        |       FASTAPI BACKEND      |
+        |           Render           |
+        |                            |
+        |  /predict   /explain       |
+        |  /metrics   /health        |
+        +----------------------------+
+                      |
+             +--------+--------+
+             |                 |
+             v                 v
+  +----------------------+  +----------------------+
+  |  CREDIT RISK MODEL   |  |  SHAP EXPLANATION    |
+  |                      |  |       SERVICE        |
+  |  Calibrated XGBoost  |  |  PermutationExplainer|
+  |  Default Probability|  |  Feature Contributions|
+  |  Risk Classification|  |  Prediction Insights |
+  +----------------------+  +----------------------+
+             |                 |
+             +--------+--------+
+                      |
+                      v
+        +----------------------------+
+        |      API RESPONSE          |
+        |                            |
+        |  Default Probability       |
+        |  Risk Classification      |
+        |  Decision Threshold       |
+        |  SHAP Feature Contributions|
+        +----------------------------+
+                      |
+                      | JSON Response
+                      v
+        +----------------------------+
+        |      REACT FRONTEND        |
+        |                            |
+        |  Display Prediction        |
+        |  Display Explanations      |
+        |  Display Model Metrics     |
+        +----------------------------+
 ```
 
----
+**Architecture overview:**
+- **Frontend:** React application hosted on Vercel for applicant input and result visualization.
+- **Backend:** FastAPI service hosted on Render, exposing REST API endpoints.
+- **Prediction service:** Calibrated XGBoost-based model generates default probabilities and risk classifications.
+- **Explainability service:** SHAP `PermutationExplainer` estimates feature contributions for individual predictions.
+- **API response:** Structured JSON responses are returned to the frontend for visualization.
 
 ## API Endpoints
 
@@ -257,7 +281,7 @@ The prediction endpoint returns information including:
 
 Explore the interactive Swagger documentation:
 
-[Open Lendrixa API Documentation](https://credit-ledger-80rn.onrender.com/docs)
+([Open Lendrixa API Documentation](https://credit-ledger-80rn.onrender.com/docs))
 
 ---
 
@@ -313,7 +337,7 @@ uvicorn app.main:app --reload
 
 Backend documentation:
 
-[http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
+([http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs))
 
 ### 3. Frontend Setup
 
@@ -343,7 +367,7 @@ npm start
 
 Frontend:
 
-[http://localhost:3000](http://localhost:3000)
+([http://localhost:3000](http://localhost:3000))
 
 **Note:** Frontend environment variables are embedded during the build. Restart the development server after changing `.env`. Never commit private environment files or secrets.
 
@@ -416,7 +440,7 @@ B.Tech — Computer Science and Engineering
 Siksha 'O' Anusandhan University, ITER
 
 - **GitHub:** ([Shobhan-04](https://github.com/Shobhan-04))
-- **LinkedIn:** ([shobhanengineer]((https://www.linkedin.com/in/shobhanengineer/)))
+- **LinkedIn:** ([shobhanengineer](https://www.linkedin.com/in/shobhanengineer/))
 
 ---
 
@@ -424,7 +448,7 @@ Siksha 'O' Anusandhan University, ITER
 
 The project uses publicly available credit risk data for educational machine learning experimentation.
 
-**Dataset:** [Credit Risk Dataset — Kaggle by laotse](https://www.kaggle.com/datasets/laotse/credit-risk-dataset)
+**Dataset:** ([Credit Risk Dataset — Kaggle by laotse](https://www.kaggle.com/datasets/laotse/credit-risk-dataset))
 
 ---
 
