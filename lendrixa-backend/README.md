@@ -251,7 +251,7 @@ https://lendrixa.vercel.app
 For local frontend development, allow:
 
 ```text
-(http://localhost:3000)
+http://localhost:3000
 ```
 
 ---
