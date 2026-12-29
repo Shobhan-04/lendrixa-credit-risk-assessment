@@ -1,0 +1,17 @@
+{
+  "model_sha256": "076f7e4a6ba200c9fabf469d6079a8593cd06ed2284adddf50d6760ee0c23d36",
+  "default_class": {
+    "value": 1,
+    "verified": true,
+    "source": "Kaggle laotse/credit-risk-dataset: loan_status 0=non-default, 1=default"
+  },
+  "threshold": {
+    "value": 0.5040265555356491,
+    "approved": true,
+    "objective": "max_f1",
+    "method": "nested_cross_validation",
+    "dataset_sha256": "b32fa6878cc21181e78cd91ceafeaaa0e48a830fab2acd8ba56fc8879124ab1b",
+    "approved_by": "user-approved",
+    "approved_on": "2026-12-29"
+  }
+}

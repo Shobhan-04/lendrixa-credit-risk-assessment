@@ -1,0 +1,12 @@
+fastapi==0.141.1
+# Security floor: fixes every Starlette advisory known on 2026-12-28.
+starlette>=1.11.2
+uvicorn[standard]==0.30.6
+pydantic==2.14.4
+numpy==2.4.6
+scipy==1.18.1
+pandas==2.2.2
+scikit-learn==1.6.1
+xgboost-cpu==3.4.1
+joblib==1.4.2
+shap==0.54.1
