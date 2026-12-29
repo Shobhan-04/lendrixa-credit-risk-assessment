@@ -51,12 +51,6 @@ The following screenshots showcase the main sections of the deployed application
 
 *Offline holdout evaluation metrics and model performance information.*
 
-**Screenshot setup:** Save actual screenshots captured from the production application in `docs/screenshots/` using these exact filenames:
-
-- `overview.png`
-- `credit-assessment.png`
-- `model-performance.png`
-
 ---
 
 ## Machine Learning Pipeline
