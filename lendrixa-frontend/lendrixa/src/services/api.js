@@ -1,5 +1,5 @@
 import axios from 'axios';
-const baseURL = process.env.REACT_APP_API_URL;
+const baseURL = process.env.REACT_APP_API_URL?.trim();
 const http = axios.create({ baseURL, timeout: 60000 });
 
 // Set a path here if auto-detection picks the wrong one.
