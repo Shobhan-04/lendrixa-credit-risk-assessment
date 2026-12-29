@@ -415,8 +415,8 @@ Potential areas for further development include:
 B.Tech — Computer Science and Engineering  
 Siksha 'O' Anusandhan University, ITER
 
-- **GitHub:** [Shobhan-04]((https://github.com/Shobhan-04))
-- **LinkedIn:** [shobhanengineer]((https://www.linkedin.com/in/shobhanengineer/))
+- **GitHub:** ([Shobhan-04](https://github.com/Shobhan-04))
+- **LinkedIn:** ([shobhanengineer]((https://www.linkedin.com/in/shobhanengineer/)))
 
 ---
 
