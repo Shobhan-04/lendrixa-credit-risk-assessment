@@ -403,6 +403,7 @@ Lendrixa is an educational and portfolio demonstration prototype.
 
 - Predictions are based on the model and dataset used during development.
 - Offline holdout metrics do not guarantee future or real-world performance.
+- Loan amount limitation: The model was trained on loan amounts ranging from ₹500 to ₹35,000. Inputs outside this observed range trigger a warning and may result in unreliable predictions.
 - Model outputs may reflect limitations or biases in the underlying dataset.
 - SHAP explanations describe model behaviour; they do not establish causation.
 - The application is not a production lending or credit approval system.
