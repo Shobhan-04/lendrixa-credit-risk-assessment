@@ -4,11 +4,11 @@ The frontend application for **Lendrixa**, an explainable machine learning proto
 
 Built with React.js and Tailwind CSS, the application provides an interactive interface for applicant data entry, credit risk predictions, model explanations, and performance evaluation.
 
-**Live Application:** [https://lendrixa.vercel.app/](https://lendrixa.vercel.app/)
+**Live Application:** ([https://lendrixa.vercel.app/](https://lendrixa.vercel.app/))
 
-**Backend API:** [https://credit-ledger-80rn.onrender.com/](https://credit-ledger-80rn.onrender.com/)
+**Backend API:** ([https://credit-ledger-80rn.onrender.com/](https://credit-ledger-80rn.onrender.com/))
 
-**API Documentation:** [Swagger UI](https://credit-ledger-80rn.onrender.com/docs)
+**API Documentation:** ([Swagger UI](https://credit-ledger-80rn.onrender.com/docs))
 
 ---
 
@@ -116,7 +116,7 @@ npm start
 
 Open the application:
 
-[http://localhost:3000](http://localhost:3000)
+([http://localhost:3000](http://localhost:3000))
 
 ### 5. Create a Production Build
 
@@ -132,7 +132,7 @@ The optimized production build is generated in the `build/` directory.
 
 The frontend communicates with the Lendrixa FastAPI backend using REST API requests.
 
-**Backend URL:** [https://credit-ledger-80rn.onrender.com/](https://credit-ledger-80rn.onrender.com/)
+**Backend URL:** ([https://credit-ledger-80rn.onrender.com/](https://credit-ledger-80rn.onrender.com/))
 
 ### API Endpoints
 
@@ -187,7 +187,7 @@ The frontend is deployed on Vercel and connected to the GitHub repository.
 
 ### Deployment Steps
 
-1. Open [Vercel](https://vercel.com/).
+1. Open ([Vercel](https://vercel.com/))
 2. Import the Lendrixa GitHub repository.
 3. Configure the frontend project root directory:
 
@@ -216,7 +216,7 @@ The project's `vercel.json` configuration handles client-side routing.
 
 ### Production URL
 
-[https://lendrixa.vercel.app/](https://lendrixa.vercel.app/)
+([https://lendrixa.vercel.app/](https://lendrixa.vercel.app/))
 
 ---
 
@@ -258,10 +258,10 @@ Predictions must not be used as the sole basis for actual lending decisions.
 
 ## Related Resources
 
-- **Main Repository:** [Lendrixa — GitHub](https://github.com/Shobhan-04/lendrixa-credit-risk-assessment)
-- **Live Application:** [Lendrixa — Vercel](https://lendrixa.vercel.app/)
-- **Backend API:** [FastAPI — Render](https://credit-ledger-80rn.onrender.com/)
-- **API Documentation:** [Swagger UI](https://credit-ledger-80rn.onrender.com/docs)
+- **Main Repository:** ([Lendrixa — GitHub](https://github.com/Shobhan-04/lendrixa-credit-risk-assessment))
+- **Live Application:** ([Lendrixa — Vercel](https://lendrixa.vercel.app/))
+- **Backend API:** ([FastAPI — Render](https://credit-ledger-80rn.onrender.com/))
+- **API Documentation:** ([Swagger UI](https://credit-ledger-80rn.onrender.com/docs))
 
 ---
 
