@@ -8,24 +8,23 @@
 
 ## Overview
 
-Lendrixa is an explainable machine learning prototype designed to demonstrate how machine learning can support credit risk assessment.
+**Lendrixa** is a full-stack, Explainable AI application for credit risk assessment that combines machine learning, backend API development, and interactive frontend technologies to generate probability-based loan default predictions.
 
-The project explores and compares three classification algorithms: **Logistic Regression, Random Forest, and XGBoost**. It implements an end-to-end workflow covering data preprocessing, model training, hyperparameter tuning, probability calibration, decision threshold optimization, and SHAP-based explainability.
+The application integrates a calibrated **XGBoost classification model** with **SHAP PermutationExplainer** to provide interpretable predictions and feature-level explanations. A **FastAPI backend** exposes REST APIs for risk prediction, model explainability, and performance evaluation, while a **React.js frontend** provides an interactive interface for applicant data entry and prediction visualization.
 
-The deployed application uses a calibrated XGBoost-based model exposed through a FastAPI backend and an interactive React frontend.
+The application is deployed using **Vercel** (frontend) and **Render** (backend), demonstrating an end-to-end workflow from machine learning integration to full-stack deployment.
 
 ### Key Highlights
 
-- End-to-end credit risk modelling workflow.
-- Comparison of Logistic Regression, Random Forest, and XGBoost.
-- Hyperparameter tuning and model evaluation.
-- Probability calibration and decision threshold optimization.
-- SHAP-based model explainability.
-- REST API integration using FastAPI.
-- Interactive React-based frontend.
-- Offline holdout evaluation metrics and confidence intervals.
-- Automated backend test suite.
-- Cloud deployment using Vercel and Render.
+- **Full-Stack Development:** Built an interactive React.js frontend and a Python FastAPI backend with REST API integration.
+- **Machine Learning:** Integrated a calibrated XGBoost classification model using 11 applicant and loan-related features.
+- **Model Evaluation:** Achieved 93.72% accuracy, 95.23% precision, and 83.70% F1-score on an independent holdout dataset of 6,306 records.
+- **Explainable AI:** Implemented SHAP PermutationExplainer to generate feature-level explanations for individual predictions.
+- **Model Optimization:** Applied probability calibration and decision-threshold optimization.
+- **Testing:** Validated backend functionality with 60 passing Pytest cases.
+- **Deployment:** Deployed the frontend on Vercel and backend on Render.
+
+**Project Classification:** Full-Stack Machine Learning | Explainable AI | FinTech
 
 ---
 
