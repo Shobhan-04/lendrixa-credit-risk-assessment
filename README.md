@@ -265,11 +265,11 @@ These results represent an offline holdout evaluation. They should not be interp
              |                 |
              v                 v
   +----------------------+  +----------------------+
-  |  CREDIT RISK MODEL   |  |  SHAP EXPLANATION    |
+  |  CREDIT RISK MODEL   |  | SHAP EXPLANATION     |
   |                      |  |       SERVICE        |
-  |  Calibrated XGBoost  |  |  PermutationExplainer|
-  |  Default Probability|  |  Feature Contributions|
-  |  Risk Classification|  |  Prediction Insights |
+  |  Calibrated XGBoost  |  | PermutationExplainer |
+  |  Default Probability|   | Feature Contributions|
+  |  Risk Classification|   | Prediction Insights  |
   +----------------------+  +----------------------+
              |                 |
              +--------+--------+
@@ -279,8 +279,8 @@ These results represent an offline holdout evaluation. They should not be interp
         |      API RESPONSE          |
         |                            |
         |  Default Probability       |
-        |  Risk Classification      |
-        |  Decision Threshold       |
+        |  Risk Classification       |
+        |  Decision Threshold        |
         |  SHAP Feature Contributions|
         +----------------------------+
                       |
